@@ -1,3 +1,5 @@
 print("hola, mundo")
 nombre = input("bienvenido ingrese su nombre: ")
 print(f"BIENVENIDO {nombre}")
+edad = input("Ingrese su edad: ")
+print(f"su edad es: {edad}")
